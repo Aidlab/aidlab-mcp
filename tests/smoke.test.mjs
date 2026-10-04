@@ -8,10 +8,8 @@ const smokePath = fileURLToPath(new URL('../scripts/smoke.mjs', import.meta.url)
 const requiredTools = [
     'aidlab_get_daily_summary',
     'aidlab_list_activities',
-    'aidlab_list_heart_rate',
-    'aidlab_list_hrv',
+    'aidlab_list_measurements',
     'aidlab_list_sleep',
-    'aidlab_list_steps',
 ]
 const openServers = new Set()
 
@@ -173,7 +171,7 @@ test('performs the MCP lifecycle and accepts the exact read-only tool surface', 
     assert.equal(result.code, 0, result.stderr)
     assert.deepEqual(mock.methods, ['initialize', 'notifications/initialized', 'tools/list'])
     assert.deepEqual(mock.protocolHeaders, [undefined, '2025-11-25', '2025-11-25'])
-    assert.match(result.stdout, /Aidlab MCP connected: 7 tools/)
+    assert.match(result.stdout, /Aidlab MCP connected: 5 tools/)
 })
 
 test('rejects a server that substitutes an Aidlab tool', async () => {

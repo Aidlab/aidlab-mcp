@@ -8,4 +8,4 @@ The public repository contains only examples and a smoke client. The hosted serv
 
 Connecting an AI provider authorizes that provider to process the wellness results requested through MCP. Server-side remote-MCP APIs may also receive the short-lived Aidlab bearer token so they can call the server. Review the provider's privacy, retention, and regional-processing controls before connecting it.
 
-The current public preview is version `1.0.0`. Security fixes are applied to the hosted endpoint and the latest revision of this repository.
+The current version is `1.1.0`. Security fixes are applied to the hosted endpoint and the latest revision of this repository.

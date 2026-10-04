@@ -3,10 +3,8 @@ const PRODUCTION_ENDPOINT = 'https://my.aidlab.com/mcp'
 const REQUIRED_TOOLS = [
     'aidlab_get_daily_summary',
     'aidlab_list_activities',
-    'aidlab_list_heart_rate',
-    'aidlab_list_hrv',
+    'aidlab_list_measurements',
     'aidlab_list_sleep',
-    'aidlab_list_steps',
 ]
 const OPTIONAL_TOOLS = ['aidlab_get_profile']
 
