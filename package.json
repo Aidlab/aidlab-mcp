@@ -1,8 +1,7 @@
 {
   "name": "aidlab-mcp-examples",
-  "version": "1.1.0",
   "private": true,
-  "description": "Configuration examples and smoke tests for the hosted Aidlab MCP server",
+  "description": "Configuration examples and a smoke test for the hosted Aidlab MCP server",
   "type": "module",
   "scripts": {
     "smoke": "node scripts/smoke.mjs",

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Aidlab/aidlab-mcp",
+  "title": "Aidlab MCP",
+  "description": "Read your Aidlab sleep, heart, activity and body data, and log entries if you allow it.",
+  "repository": {
+    "url": "https://github.com/Aidlab/aidlab-mcp",
+    "source": "github"
+  },
+  "version": "1.2.1",
+  "websiteUrl": "https://www.aidlab.com/developer/docs/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://my.aidlab.com/mcp"
+    }
+  ]
+}
